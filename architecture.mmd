@@ -1,0 +1,9 @@
+graph TD
+
+User --> Agent
+Agent --> Retriever
+Retriever --> VectorDB
+VectorDB --> KnowledgeBase
+Agent --> LLM
+LLM --> Response
+Response --> User

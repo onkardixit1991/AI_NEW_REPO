@@ -1,0 +1,5 @@
+Snowflake is a cloud data warehouse.
+
+Matillion is an ETL tool used for data integration.
+
+LangChain is a framework to build AI agents and RAG pipelines.
